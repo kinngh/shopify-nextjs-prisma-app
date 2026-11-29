@@ -1,6 +1,6 @@
 {
   "name": "shopify-nextjs-prisma-app",
-  "version": "2026.10.23",
+  "version": "2026.11.29",
   "type": "module",
   "author": {
     "name": "Harshdeep Singh Hura",
@@ -40,10 +40,10 @@
     "@prisma/adapter-pg": "^7.10.1",
     "@prisma/client": "^7.10.1",
     "@shopify/polaris": "^13.9.5",
-    "@shopify/shopify-api": "^15.0.1",
+    "@shopify/shopify-api": "^15.1.2",
     "cryptr": "^6.4.0",
-    "dotenv": "^18.0.9",
-    "next": "16.4.3",
+    "dotenv": "^18.0.10",
+    "next": "16.4.6",
     "next-api-middleware": "^3.0.0",
     "pg": "^8.23.1",
     "react": "19.3.1",
@@ -53,7 +53,7 @@
     "@iarna/toml": "^2.2.5",
     "@shopify/polaris-types": "^2.0.0",
     "npm-check-updates": "^23.1.1",
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.1",
     "prisma": "^7.10.1"
   }
 }
